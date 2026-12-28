@@ -1,0 +1,15 @@
+<h1>Error-Message Bioinformatics Assistant</h1>
+<p>Make sure you remove all personal information before pasting your error message.</p>
+
+    <form method="post">
+    <p>Paste your error message:</p>
+    <textarea name="error_message" rows="8" cols="70"></textarea>
+    <p>Your operating system:</p>
+    <input name="user_os">
+    <button type="submit">Explain my error</button>
+</form>
+
+<div>{{ answer|safe }}</div>
+
+
+
